@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T09:56:41.150426",
+  "generated_at": "2026-12-07T11:01:16.019409",
   "total_papers": 36,
   "papers": [
     {
@@ -632,6 +632,34 @@
     },
     {
       "id": "api-0017",
+      "title": "When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction",
+      "authors": [
+        "Satwik Ram Kodandaram",
+        "Monalika Padma Reddy",
+        "Xiaojun Bi",
+        "Jiawei Zhou",
+        "IV Ramakrishnan",
+        "Vikas Ashok"
+      ],
+      "year": 2026,
+      "venue": "",
+      "url": "http://arxiv.org/abs/2612.07780v1",
+      "topic": "eval_methodology",
+      "tags": [
+        "benchmark",
+        "evaluation",
+        "agent"
+      ],
+      "citations": 0,
+      "abstract": "Existing evaluations of computer-use agents (CUAs) largely rely on predefined benchmark tasks and end-to-end success metrics, offering limited insight into everyday use. They seldom consider accessibility, leaving it unclear how effectively CUAs support blind screen-reader users navigating visually complex applications. We present a human-centered evaluation grounded in real-world interaction data from a three-week diary study with 8 blind screen-reader users. Using OLLA, a screen-reader-accessible CUA prototype, participants issued 1,258 commands across 12 desktop applications. We evaluated five CUAs on these participant-generated commands using task outcomes, step-level progress, and execution traces, complemented by interviews. The best-performing agent completed 52.5% of commands, while its partially completed attempts achieved 68.3% of required steps on average. Failures involved interface grounding, constraint tracking, and task termination; participants also emphasized contextua",
+      "key_findings": [],
+      "methodology": "",
+      "car_control_insight": "",
+      "car_control_score": 0,
+      "source": "arxiv"
+    },
+    {
+      "id": "api-0018",
       "title": "Evaluation Agent: Efficient and Promptable Evaluation Framework for Visual Generative Models",
       "authors": [
         "Fan Zhang",
@@ -657,7 +685,7 @@
       "source": "arxiv"
     },
     {
-      "id": "api-0018",
+      "id": "api-0019",
       "title": "EcoAgent-Bench: Evaluating Economic Decision-Making in Budget-Constrained LLM Agents",
       "authors": [
         "Jie Wu",
@@ -675,33 +703,6 @@
       ],
       "citations": 0,
       "abstract": "Agent benchmarks usually measure task completion and treat resource use as an auxiliary statistic. In deployment, however, the choice among a local lookup, broad search, composite research tool, stronger model, or human escalation is part of the task itself. We introduce EcoAgent-Bench, in which every task specifies priced actions and an explicit budget. Its 304 real-derived tasks span five families adapted from GAIA, HotpotQA, and MuSiQue, and test four decisions: avoiding unnecessary escalation, escalating when local evidence is insufficient, selecting a model tier, and stopping on unsupported premises. We evaluate seven LLM agents in tool-API and workspace-CLI settings, together with four oracle scripted controls. Micro-averaged accuracy rewards one-sided policies: always-escalate controls achieve high micro success while failing save-oriented tasks. We therefore also report an economic-consistency score (the worse of accuracy on upgrade-oriented and save-oriented family groups) whi",
-      "key_findings": [],
-      "methodology": "",
-      "car_control_insight": "",
-      "car_control_score": 0,
-      "source": "arxiv"
-    },
-    {
-      "id": "api-0019",
-      "title": "Towards Effective GenAI Multi-Agent Collaboration: Design and Evaluation for Enterprise Applications",
-      "authors": [
-        "Raphael Shu",
-        "Nilaksh Das",
-        "Michelle Yuan",
-        "Monica Sunkara",
-        "Yi Zhang"
-      ],
-      "year": 2024,
-      "venue": "",
-      "url": "http://arxiv.org/abs/2412.05449v1",
-      "topic": "agent_evaluation",
-      "tags": [
-        "benchmark",
-        "evaluation",
-        "agent"
-      ],
-      "citations": 0,
-      "abstract": "AI agents powered by large language models (LLMs) have shown strong capabilities in problem solving. Through combining many intelligent agents, multi-agent collaboration has emerged as a promising approach to tackle complex, multi-faceted problems that exceed the capabilities of single AI agents. However, designing the collaboration protocols and evaluating the effectiveness of these systems remains a significant challenge, especially for enterprise applications. This report addresses these challenges by presenting a comprehensive evaluation of coordination and routing capabilities in a novel multi-agent collaboration framework. We evaluate two key operational modes: (1) a coordination mode enabling complex task completion through parallel communication and payload referencing, and (2) a routing mode for efficient message forwarding between agents. We benchmark on a set of handcrafted scenarios from three enterprise domains, which are publicly released with the report. For coordination",
       "key_findings": [],
       "methodology": "",
       "car_control_insight": "",
